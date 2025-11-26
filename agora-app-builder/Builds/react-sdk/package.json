@@ -1,0 +1,12 @@
+{
+  "name": "@appbuilder/react",
+  "version": "3.1.11-L24JppojEG",
+  "private": true,
+  "main": "index.js",
+  "types": "index.d.ts",
+  "peerDependencies": {
+    "react": "^18",
+    "react-dom": "^18",
+    "react-router-dom": "^5"
+  }
+}
